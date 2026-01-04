@@ -37,3 +37,8 @@ This project demonstrates real-world implementation of authentication, CRUD oper
 
 ## 📁 Project Structure
 
+Doctor-Appointment-Web-using-MERN-Stack
+│
+├── frontend
+└── backend
+
